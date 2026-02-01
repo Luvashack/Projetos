@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Previsão do Tempo</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+
+  <!-- Pesquisa -->
+
+   <form id="container">
+    <i class="fa-solid fa-location-dot"></i>
+  <input 
+    type="text" 
+    id="search-city" 
+    placeholder="Digite a cidade ou país"
+  >
+
+  <button id="btn" type="button"><i class="fa-solid fa-magnifying-glass"></i></button>
+
+
+  <!-- Resultado -->
+   <div id="result">
+  <h2 id="cityName"></h2>
+
+  <div id="weather">
+  <p id="weather-value"></p>
+ <img id="weather-icon" alt="Ícone do clima" style="display: none;">
+</div>
+
+<div id="temp">
+
+<p id="temp-value"></p>
+</div>
+
+  <p id="feels-value"></p>
+  <p id="humidity-value"></p>
+  <p id="wind-value"></p>
+</div>
+</form>
+
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
